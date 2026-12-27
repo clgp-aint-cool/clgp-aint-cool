@@ -3,7 +3,7 @@
 
 # Veef tooi 
 
-System Engineer Intern @ CMC Cloud
+Cloud Engineer @ CMC Cloud
 
 <img src= "https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExZHY1N2l2cjh1bDF3dHBxM3RlcnFkZWNjN2wwc2hoNWYzdnN4MDRwaCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/11KzOet1ElBDz2/giphy.gif">
 
@@ -16,11 +16,10 @@ clgp@localmachine: ~/my_readme (main⚡)$ cat readme.md
 ```csharp
 
 Username: CLGP
-WhoamI: A 3rd year student at HCM University of Science
+Working: Cloud Enginner at CMC Cloud 
 OS: Arch / Macos
 Shell: zsh 
 Location: HCM city
-Languages: G
 Learning: everything i guess
 ```
 # GitHub Stats:
